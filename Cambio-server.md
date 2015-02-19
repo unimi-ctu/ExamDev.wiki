@@ -14,3 +14,5 @@ in particolare
 dato che deve scrivere nella root in wwwesami il gruppo user ha anche permessi di scrittura
 
 è stato impostato il reciclo programmato alle 4 di notte
+
+ricordarsi di modificare le impostazioni del locale del server, sia in pannello di controllo che su iis nella sezione .net globalization
